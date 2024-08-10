@@ -1,0 +1,1 @@
+Helpful comparison table at https://github.com/Olical/conjure/wiki/Client-features
